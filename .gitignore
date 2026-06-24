@@ -1,0 +1,39 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual env
+venv/
+.venv/
+env/
+
+# env config
+.env
+.env.*
+
+# logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# RAG index / database / cache
+*.faiss
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+
+# data
+data/
+datasets/
+uploads/
+
+# system
+.DS_Store
+Thumbs.db

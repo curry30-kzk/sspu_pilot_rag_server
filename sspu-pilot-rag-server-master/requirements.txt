@@ -1,0 +1,11 @@
+faiss-cpu
+Flask
+flask_cors
+flask_sqlalchemy
+numpy
+PyJWT
+Requests
+SQLAlchemy
+Werkzeug
+pymysql
+python-dotenv
